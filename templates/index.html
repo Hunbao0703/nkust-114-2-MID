@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+        <script src="{{ url_for('static', filename='scripts.js')}}"></script>
+        <title>Report</title>
+    </head>
+    <body>
+        <!--earthquake-->
+        <div class="box">
+            <div class="header">
+                <button type="button" onclick="reloadEarthquake()">更新地震報告</button>
+                <h2>中央氣象署地震報告</h2>
+                <p id="earthquakeuptime"></p>
+            </div>
+            <div class="showreport">
+                <img id="earthquakeimg" src="" alt="earthquakeimg">
+                <div class="showreportcontent" id="earthquakecontent" style="text-align: left;">loading...</div>
+            </div>
+        </div>
+
+        <!--temp-->
+        <div class="box">
+            <div class="header">
+                <button type="button" onclick="reloadTemp()">更新溫度特報</button>
+                <h2 id="temp_title">中央氣象署</h2>
+                <p id="tempuptime"></p>
+            </div>
+            <div class="showreport">
+                <div class="showreportcontent" id="tempcontent"></div>
+            </div>
+        </div>
+
+        <!--rain-->
+        <div class="box">
+            <div class="header">
+                <button type="button" onclick="reloadRain()">更新豪大雨特報</button>
+                <h2 id="rain_title">中央氣象署</h2>
+                <p id="rainuptime"></p>
+            </div>
+            <div class="showreport">
+                <div class="showreportcontent" id="raincontent"></div>
+            </div>
+        </div>
+
+        <!--24小時-->
+        <div class="box">
+            <div class="header">
+                <button type="button" onclick="reloadWeather()">更新天氣預報</button>
+                <h2>24小時天氣預報</h2>
+                <p id="weatheruptime"></p>
+            </div>
+            <div class="showreport">
+                <div class="weathers" id="weathers"></div>
+            </div>
+            
+        </div>
+
+        <script>reloadEarthquake(); reloadTemp(); reloadRain(); reloadWeather();</script>
+    </body>
+</html>

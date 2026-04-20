@@ -1,0 +1,72 @@
+body {
+    background-color: #e3eefa;
+    font-family: Arial, sans-serif;
+}
+
+.box {
+    margin-top: 2px;
+    border: 1px solid black;
+}
+
+.header {
+    border-bottom: 1px solid black;
+    display: flex;
+    align-items: center;
+    height: 40px;
+    position: relative;
+}
+
+.header button {
+    position: absolute; /* 絕對定位 */
+    left: 10px; /* 距離左邊10像素 */
+}
+
+.header h2 {
+    margin: auto;
+}
+
+.header p {
+    position: absolute;
+    right: 4px;
+    top: 4px;
+}
+
+.showreport {
+    position: relative;
+    display: flex;
+}
+
+.showreport img {
+    width: 50%;
+    height: 50%;
+}
+
+.showreportcontent {
+    position: relative;
+    left: 10px;
+    width: 99.5%;
+    text-align: center;
+}
+
+.showreportcontent p {
+    font-size: 20px;
+}
+
+.area_value {
+    text-align: center;
+}
+
+.area_value p {
+    margin-top: 0px;
+}
+
+.weathers {
+    display: flex;
+    width: 100%;
+}
+
+.weather {
+    width: 33.3%;
+    text-align: center;
+    border-right: 1px solid black; 
+}
