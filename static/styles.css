@@ -1,72 +1,240 @@
-body {
-    background-color: #e3eefa;
-    font-family: Arial, sans-serif;
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
 }
 
-.box {
-    margin-top: 2px;
-    border: 1px solid black;
+body{
+    font-family:"Segoe UI","Microsoft JhengHei",sans-serif;
+    background:linear-gradient(
+        135deg,
+        #0f172a,
+        #1e293b,
+        #334155
+    );
+    min-height:100vh;
+    padding:30px;
+    color:white;
 }
 
-.header {
-    border-bottom: 1px solid black;
-    display: flex;
-    align-items: center;
-    height: 40px;
-    position: relative;
+.box{
+    margin-bottom:25px;
+    border-radius:20px;
+    overflow:hidden;
+
+    background:rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,0.15);
+
+    box-shadow:
+    0 8px 32px rgba(0,0,0,.25);
 }
 
-.header button {
-    position: absolute; /* 絕對定位 */
-    left: 10px; /* 距離左邊10像素 */
+.header{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    min-height:70px;
+
+    position:relative;
+
+    background:
+    rgba(255,255,255,.05);
+
+    border-bottom:
+    1px solid rgba(255,255,255,.1);
 }
 
-.header h2 {
-    margin: auto;
+.header h2{
+    font-size:24px;
+    font-weight:700;
 }
 
-.header p {
-    position: absolute;
-    right: 4px;
-    top: 4px;
+.header p{
+    position:absolute;
+    right:20px;
+    font-size:13px;
+    opacity:.7;
 }
 
-.showreport {
-    position: relative;
-    display: flex;
+.header button{
+    position:absolute;
+    left:20px;
+
+    border:none;
+
+    padding:10px 16px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    background:#3b82f6;
+
+    color:white;
+
+    font-weight:600;
+
+    transition:.25s;
 }
 
-.showreport img {
-    width: 50%;
-    height: 50%;
+.header button:hover{
+    transform:translateY(-2px);
+
+    background:#2563eb;
 }
 
-.showreportcontent {
-    position: relative;
-    left: 10px;
-    width: 99.5%;
-    text-align: center;
+.showreport{
+    padding:25px;
 }
 
-.showreportcontent p {
-    font-size: 20px;
+.showreport img{
+    width:40%;
+    border-radius:16px;
+    box-shadow:
+    0 0 20px rgba(0,0,0,.25);
 }
 
-.area_value {
-    text-align: center;
+.showreportcontent{
+    width:100%;
+    padding-left:25px;
 }
 
-.area_value p {
-    margin-top: 0px;
+.showreportcontent p{
+    line-height:1.8;
+    font-size:17px;
 }
 
-.weathers {
-    display: flex;
-    width: 100%;
+.area_value{
+    margin-top:20px;
 }
 
-.weather {
-    width: 33.3%;
-    text-align: center;
-    border-right: 1px solid black; 
+.area_value p{
+    margin-top:6px;
+}
+
+.weathers{
+    display:flex;
+    gap:20px;
+    width:100%;
+}
+
+.weather{
+    flex:1;
+
+    border:none;
+
+    background:
+    rgba(255,255,255,.06);
+
+    border-radius:16px;
+
+    padding:20px;
+
+    transition:.25s;
+}
+
+.weather:hover{
+    transform:translateY(-5px);
+
+    background:
+    rgba(255,255,255,.12);
+}
+
+.weather h2{
+    margin-bottom:15px;
+
+    padding-bottom:10px;
+
+    border-bottom:
+    1px solid rgba(255,255,255,.2);
+}
+
+.weather p{
+    margin-bottom:10px;
+    line-height:1.5;
+}
+
+#tempcontent{
+    text-align:left;
+}
+
+#raincontent{
+    text-align:left;
+}
+
+#earthquakecontent{
+    text-align:left;
+}
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#64748b;
+    border-radius:99px;
+}
+
+@media(max-width:1000px){
+
+    body{
+        padding:12px;
+    }
+
+    .showreport{
+        flex-direction:column;
+    }
+
+    .showreport img{
+        width:100%;
+        margin-bottom:20px;
+    }
+
+    .showreportcontent{
+        padding-left:0;
+    }
+
+    .weathers{
+        flex-direction:column;
+    }
+
+    .header{
+        min-height:110px;
+    }
+
+    .header button{
+        top:10px;
+        left:50%;
+        transform:translateX(-50%);
+    }
+
+    .header p{
+        bottom:10px;
+        right:50%;
+        transform:translateX(50%);
+    }
+
+    .header h2{
+        margin-top:25px;
+        text-align:center;
+    }
+
+    .hero{
+        text-align:center;
+        margin-bottom:30px;
+    }
+
+    .hero h1{
+        font-size:42px;
+        margin-bottom:10px;
+    }
+
+    .hero p{
+        opacity:.7;
+        font-size:18px;
+    }
 }

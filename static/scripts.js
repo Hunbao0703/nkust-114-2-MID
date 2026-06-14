@@ -19,7 +19,12 @@ async function reloadEarthquake() {
     `;
     for (const a of data.area_value) {
         document.getElementById('area_value').innerHTML += `
-            <p>----------------------------------</p>
+            <hr style="
+            border:none;
+            height:1px;
+            background:rgba(255,255,255,.15);
+            margin:15px 0;
+            ">
             <p style="font-size: 24px;">${a[0]}</p>
             <p>${a[1]}</p>
         `;
